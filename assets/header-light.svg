@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="190" viewBox="0 0 960 190" role="img" aria-labelledby="title">
+<title id="title">Mohd Zubair Ahmed, Java Backend Developer</title>
+<defs><clipPath id="clip"><rect width="960" height="190" rx="10"/></clipPath></defs>
+<g clip-path="url(#clip)">
+<rect width="960" height="190" fill="#f5f6f4"/>
+<g fill="none" stroke="#c4cfcb" stroke-width="1" opacity=".8"><path d="M683 -18 C617 39 623 74 662 104 S714 165 665 213" /><path d="M695 -18 C629 39 635 74 674 104 S726 165 677 213" /><path d="M707 -18 C641 39 647 74 686 104 S738 165 689 213" /><path d="M719 -18 C653 39 659 74 698 104 S750 165 701 213" /><path d="M731 -18 C665 39 671 74 710 104 S762 165 713 213" /><path d="M743 -18 C677 39 683 74 722 104 S774 165 725 213" /><path d="M755 -18 C689 39 695 74 734 104 S786 165 737 213" /><path d="M767 -18 C701 39 707 74 746 104 S798 165 749 213" /><path d="M779 -18 C713 39 719 74 758 104 S810 165 761 213" /><path d="M791 -18 C725 39 731 74 770 104 S822 165 773 213" /><path d="M803 -18 C737 39 743 74 782 104 S834 165 785 213" /></g>
+<rect x="35" y="35" width="23" height="2" fill="#176b60"/>
+<text x="35" y="94" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" letter-spacing="-1.2" fill="#202a30">Mohd Zubair Ahmed</text>
+<text x="36" y="127" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#50616a">Java Backend Developer</text>
+<text x="36" y="157" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#50616a">Spring Boot · REST APIs · Automation</text>
+</g></svg>
